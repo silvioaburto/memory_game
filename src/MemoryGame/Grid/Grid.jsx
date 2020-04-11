@@ -23,7 +23,7 @@ export default class Grid extends Component {
           return (
               <div id={`node-${row}-${col}`} className={`node ${extraClassName}`} onMouseDown = {() => onMouseDown(row,col)}>
                 <div className='node-num'>{cellId}</div>
-              </div>          
+              </div>             
           );
     }
 }
